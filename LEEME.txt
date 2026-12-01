@@ -1,0 +1,29 @@
+PÁGINA INSTITUCIONAL - EEST N.º 5 GALILEO GALILEI
+
+ESTRUCTURA DEL PROYECTO:
+- index.html: página principal.
+- historia.html: historia y escudo institucional.
+- especialidades.html: ciclo básico, informática, multimedios, programación, talleres y laboratorios.
+- imagenes.html: galería con fotografías de la institución.
+- contacto.html: dirección, teléfonos, correo y formulario demostrativo.
+- style.css: todos los estilos del sitio.
+- script.js: interacción del formulario de prueba.
+- img/: carpeta para imágenes del proyecto.
+
+PARA ABRIR:
+1. Extraé el ZIP.
+2. Abrí la carpeta en Visual Studio Code.
+3. Abrí index.html en el navegador.
+
+El diseño toma como referencia la página Milanesas Coteja: encabezado, menú, portada, tarjetas, galería, colores suaves y pie de página. Se adaptó el contenido a la escuela. Se usa CSS con Flexbox, Grid, selectores de clase y etiquetas, y media queries.
+
+Las imágenes del escudo, edificio y espacios de trabajo se cargan desde el sitio oficial galileo.edu.ar, por eso se necesita Internet.
+
+INFORMACIÓN CONSULTADA EN EL SITIO OFICIAL:
+https://galileo.edu.ar/sitio23/
+https://galileo.edu.ar/sitio23/historia/
+https://galileo.edu.ar/sitio23/nuestra-escuela/
+https://galileo.edu.ar/sitio23/ciclo-basico/
+https://galileo.edu.ar/sitio23/informatica/
+https://galileo.edu.ar/sitio23/multimedios/
+https://galileo.edu.ar/sitio23/programacion/
